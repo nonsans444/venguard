@@ -1,0 +1,6 @@
+{
+  "name": "Web Video Editor",
+  "description": "An intuitive client-side video editor featuring timeline trimming, dynamic custom text overlays, filters, and real-time capture exporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
